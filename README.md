@@ -39,3 +39,25 @@ EH-C is an unofficial community modification based on Event Horizon v1.13.2, ext
 已完成隔离 Unity 原生回归及独立构建。Windows 成品冷启动和 Android 真机覆盖升级尚未实测；升级前请备份存档。Isolated Unity regression and independent builds passed. Packaged Windows cold startup and on-device Android upgrade have not been tested; back up saves before upgrading.
 
 基于 [Event Horizon by Pavel Zinchenko](https://github.com/PavelZinchenko/event-horizon-main)（GPLv3）。EH-C 为独立社区项目，并非官方发行版。 EH-C is an independent community project, not an official release.
+
+## 0.2.1 修复版 / Patch release
+
+请在 [Releases](https://github.com/Creaya/EH-C/releases) 查看 0.2.1；如果尚未列出，说明该版本仍在发布准备中。
+Find 0.2.1 on the Releases page when available.
+
+- 修复七张矩形组件贴图装配时的拉伸，替换巨型燃料电池和巨型装甲电池的透明四横罐贴图。
+- 补齐 DBE 825 个字段和 552 个枚举显示标签的简中、繁中、英文及俄文，并改善常用操作界面的翻译。部分异常诊断仍可能显示中文。
+- 保持游戏平衡数据不变；Windows 和 Android 均完成对应源码独立重建。
+
+- Fixed installed rendering of seven rectangular component sprites and replaced the two giant battery illustrations with transparent four-cylinder artwork.
+- Added four-language DBE display labels for 825 fields and 552 enum entries, plus common UI messages. Some exceptional diagnostic messages may remain in Chinese.
+- Gameplay balance data is unchanged; independent builds from the corresponding source passed for Windows and Android.
+
+| File | SHA-256 |
+|---|---|
+| EH-C-0.2.1-Windows-x64.zip | `3f0b6706a42f0b0d979dbb12a35877d07134bc241c73fa7beb867e5173e8a57d` |
+| EH-C-0.2.1-Android-arm64.apk | `b6628d22d1223e3801d6720ba91a00a496547368e7d30c3948580a14363c8d25` |
+| EH-C-0.2.1-Source.zip | `330cbab936b8f7b27219916aec377d6b6fd95df6d4988323f5fd896c9311bb24` |
+
+对应源码为 **EH-C-0.2.1-Source.zip**，而非 GitHub 自动生成的 ZIP。装配拖拽、旋转、跨进程保存重开、Windows 成品冷启动及 Android 真机覆盖升级未实测；升级前备份存档。
+The corresponding source is **EH-C-0.2.1-Source.zip**, not GitHub’s automatically generated archive. Manual drag, rotation, cross-process save/reopen, packaged Windows cold startup and on-device Android upgrade remain untested. Back up saves before upgrading.
